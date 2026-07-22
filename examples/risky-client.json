@@ -1,0 +1,7 @@
+{
+  "redirect_uris": [
+    "http://0.0.0.0/cb",
+    "https://*.example.com/cb"
+  ],
+  "scope": "read repo offline_access"
+}
